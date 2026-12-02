@@ -1,2 +1,2 @@
 # odin-recipes
-repository for the TOP
+repository for the TOP odin-recipes project
